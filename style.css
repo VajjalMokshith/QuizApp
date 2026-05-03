@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #0f3460);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    width: 600px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 32px;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 20px;
+    color: #1a1a2e;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+p {
+    color: #7f8c8d;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+button {
+    background: #0f3460;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #e94560;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+#question-count {
+    font-size: 14px;
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+#timer {
+    background: #e94560;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#timer.warning {
+    background: #e67e22;
+}
+
+#timer.danger {
+    background: #c0392b;
+}
+
+#options-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.option-btn {
+    background: #f0f4ff;
+    color: #1a1a2e;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-top: 0;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.option-btn:hover {
+    background: #0f3460;
+    color: white;
+}
+
+.option-btn.correct {
+    background: #16a085;
+    color: white;
+    border-color: #16a085;
+}
+
+.option-btn.wrong {
+    background: #e94560;
+    color: white;
+    border-color: #e94560;
+}
+
+.option-btn:disabled {
+    cursor: not-allowed;
+}
+
+#next-btn {
+    background: #16a085;
+    margin-top: 8px;
+}
+
+#next-btn:hover {
+    background: #0f3460;
+}
+
+#score-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1a1a2e;
+    margin: 16px 0;
+}
+
+#result-message {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.hidden {
+    display: none;
+}
